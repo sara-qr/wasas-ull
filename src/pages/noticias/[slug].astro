@@ -20,13 +20,18 @@ const { item } = Astro.props as { item: NewsItem };
         <strong class={`news-card__tag news-card__tag--${item.tone}`}>{item.tag}</strong>
       </div>
       <h1>{item.title}</h1>
-      <figure class="news-detail__hero"><img src={item.images[0].src} alt={item.images[0].alt} /></figure>
-      <div class="news-detail__content"><p>{item.content}</p></div>
-      {item.images.length > 1 && (
-        <section class="news-detail__gallery" aria-label="Más imágenes de la noticia">
-          {item.images.slice(1).map((image) => <img src={image.src} alt={image.alt} loading="lazy" />)}
-        </section>
+      {item.images.length > 1 ? (
+        <div class="news-detail__gallery" role="group" aria-label="Imágenes de la noticia">
+          {item.images.map((image, index) => (
+            <a href={image.src}>
+              <img src={image.src} alt={image.alt} loading={index === 0 ? "eager" : "lazy"} />
+            </a>
+          ))}
+        </div>
+      ) : (
+        <figure class="news-detail__hero"><img src={item.images[0].src} alt={item.images[0].alt} /></figure>
       )}
+      <div class="news-detail__content"><p>{item.content}</p></div>
       {(item.funding || item.disclaimer) && (
         <aside class="news-detail__funding">
           {item.funding && <p>{item.funding}</p>}

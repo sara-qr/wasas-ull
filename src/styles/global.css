@@ -647,14 +647,24 @@ a {
 .news-detail__gallery {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
+  gap: clamp(0.5rem, 2vw, 1rem);
   margin: 2rem 0;
 }
 
 .news-detail__gallery img {
+  display: block;
   width: 100%;
-  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
   border-radius: 1rem;
+}
+
+.news-detail__gallery a:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.news-detail__gallery a:last-child:nth-child(odd) img {
+  aspect-ratio: 16 / 9;
 }
 
 .news-detail__funding {
@@ -1117,10 +1127,6 @@ a {
   }
 
   .news-grid--page {
-    grid-template-columns: 1fr;
-  }
-
-  .news-detail__gallery {
     grid-template-columns: 1fr;
   }
 
