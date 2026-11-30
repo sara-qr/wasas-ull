@@ -21,7 +21,7 @@ const { item } = Astro.props as { item: NewsItem };
       </div>
       <h1>{item.title}</h1>
       {item.images.length > 1 ? (
-        <div class="news-detail__gallery" role="group" aria-label="Imágenes de la noticia">
+        <div class="news-detail__gallery" role="group" aria-label="Article photos">
           {item.images.map((image, index) => (
             <a href={image.src}>
               <img src={image.src} alt={image.alt} loading={index === 0 ? "eager" : "lazy"} />

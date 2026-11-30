@@ -20,41 +20,41 @@ export const newsItems: NewsItem[] = [
     "date": null,
     "tag": "WASAS",
     "tone": "violet",
-    "title": "Clausura del proyecto WASAS",
-    "excerpt": "El encuentro de clausura reunió a miembros de WASAS de diferentes países.",
-    "content": "El proyecto WASAS celebró su clausura con un encuentro que reunió a miembros del equipo de diferentes países. La jornada combinó presentaciones y conversaciones entre los socios y puso el broche final al trabajo compartido en torno al deporte inclusivo, la naturaleza y el bienestar.",
+    "title": "WASAS Project Closing Event",
+    "excerpt": "The closing event brought together WASAS project members from different countries.",
+    "content": "WASAS marked the end of the project with a gathering of team members from different countries. The day included presentations and conversations among the partners and concluded their work together on inclusive sport, nature and wellbeing.",
     "images": [
       {
         "src": "/images/news/post-24/PHOTO-2026-11-27-15-04-52%202.jpg",
-        "alt": "Foto de grupo de los miembros de WASAS en la sala de clausura"
+        "alt": "Group photo of WASAS project members at the closing event"
       },
       {
         "src": "/images/news/post-24/PHOTO-2026-11-27-15-05-49.jpg",
-        "alt": "Dos personas de pie junto al cartel de WASAS"
+        "alt": "Two people standing next to the WASAS poster"
       },
       {
         "src": "/images/news/post-24/PHOTO-2026-11-27-15-05-49%2010.jpg",
-        "alt": "Ponente ante la diapositiva de bienvenida"
+        "alt": "Speaker in front of the welcome slide"
       },
       {
         "src": "/images/news/post-24/PHOTO-2026-11-27-15-05-49%2012.jpg",
-        "alt": "Dos ponentes en la mesa de presentaciones"
+        "alt": "Two speakers at the presentation table"
       },
       {
         "src": "/images/news/post-24/PHOTO-2026-11-27-15-05-49%2015.jpg",
-        "alt": "Ponente junto a una diapositiva con ilustraciones"
+        "alt": "Speaker beside a slide with illustrations"
       },
       {
         "src": "/images/news/post-24/PHOTO-2026-11-27-15-05-49%2017.jpg",
-        "alt": "Intervención ante una pantalla de proyección"
+        "alt": "Speaker in front of a projection screen"
       },
       {
         "src": "/images/news/post-24/PHOTO-2026-11-27-15-05-49%2019.jpg",
-        "alt": "Ponente ante un micrófono y un portátil"
+        "alt": "Speaker with a microphone and laptop"
       },
       {
         "src": "/images/news/post-24/PHOTO-2026-11-27-15-05-49%202.jpg",
-        "alt": "Asistentes conversando alrededor de una mesa"
+        "alt": "Attendees talking around a table"
       }
     ],
     "sourcePost": 24
@@ -64,49 +64,49 @@ export const newsItems: NewsItem[] = [
     "date": null,
     "tag": "WASAS",
     "tone": "violet",
-    "title": "Actividad de WASAS en la playa de Los Cristianos",
-    "excerpt": "WASAS celebró una actividad al aire libre en la playa de Los Cristianos, en Tenerife.",
-    "content": "La playa de Los Cristianos, en Tenerife, acogió una actividad al aire libre del proyecto WASAS. El grupo se reunió en la arena y realizó actividades junto a las redes de voleibol. La jornada conectó el deporte y la convivencia con el entorno costero.",
+    "title": "WASAS Activity at Los Cristianos Beach",
+    "excerpt": "WASAS held an outdoor activity at Los Cristianos Beach in Tenerife.",
+    "content": "Los Cristianos Beach in Tenerife hosted an outdoor activity for the WASAS project. The group gathered on the sand and took part in activities by the volleyball nets. The day brought together sport, time spent with others and the coastal setting.",
     "images": [
       {
         "src": "/images/news/post-23/PHOTO-2026-11-27-15-07-43%2012.jpg",
-        "alt": "Foto de grupo de los participantes en la playa de Los Cristianos"
+        "alt": "Group photo of participants at Los Cristianos Beach"
       },
       {
         "src": "/images/news/post-23/PHOTO-2026-11-27-15-07-43%20%281%29.jpg",
-        "alt": "Vista de la playa con participantes junto a las redes"
+        "alt": "View of the beach with participants by the nets"
       },
       {
         "src": "/images/news/post-23/PHOTO-2026-11-27-15-07-43%202.jpg",
-        "alt": "Red de voleibol en la arena frente al mar"
+        "alt": "Volleyball net on the sand by the sea"
       },
       {
         "src": "/images/news/post-23/PHOTO-2026-11-27-15-07-43%203.jpg",
-        "alt": "Zona de actividad en la playa vista desde la red"
+        "alt": "Beach activity area viewed from the net"
       },
       {
         "src": "/images/news/post-23/PHOTO-2026-11-27-15-07-43%205.jpg",
-        "alt": "Participante junto a un poste de la red de voleibol"
+        "alt": "Participant beside a volleyball net post"
       },
       {
         "src": "/images/news/post-23/PHOTO-2026-11-27-15-07-43%206.jpg",
-        "alt": "Participantes al otro lado de la red de voleibol"
+        "alt": "Participants on the far side of the volleyball net"
       },
       {
         "src": "/images/news/post-23/PHOTO-2026-11-27-15-07-43%207.jpg",
-        "alt": "Participantes reunidos de pie en la arena"
+        "alt": "Participants standing together on the sand"
       },
       {
         "src": "/images/news/post-23/PHOTO-2026-11-27-15-07-43%208.jpg",
-        "alt": "Una persona habla al grupo sentado en la playa"
+        "alt": "A person speaks to the group seated on the beach"
       },
       {
         "src": "/images/news/post-23/PHOTO-2026-11-27-15-07-43%209.jpg",
-        "alt": "Participantes sentados en la arena durante la actividad"
+        "alt": "Participants sitting on the sand during the activity"
       },
       {
         "src": "/images/news/post-23/PHOTO-2026-11-27-15-07-43%2011.jpg",
-        "alt": "Vista del grupo sentado junto a la zona de juego"
+        "alt": "View of the seated group beside the playing area"
       }
     ],
     "sourcePost": 23
